@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  annotations:
+    avp.kubernetes.io/remove-missing: "true"
+  name: test-avp 
+  namespace: "argo-cpin"
+data:
+  argoUrl: <path:dso-integ-dso/data/env/conf-dso/apps/global/values#domain | jsonPath {.argocd}>
